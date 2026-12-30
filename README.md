@@ -164,9 +164,7 @@ A weather forecasting application designed to help users explore weather conditi
 
 **What I Learned:** Working with weather APIs, handling dynamic data, and presenting information through an interactive interface.
 
-**Live Demo:** [Add your live project URL]
-
-**GitHub Repository:** [Add your repository URL]
+**GitHub Repository:** https://github.com/patelmai48/weather-forecast
 
 ---
 
@@ -208,7 +206,8 @@ An interactive animation playground designed to explore modern frontend animatio
 
 **What I Learned:** Building interactive React components, implementing motion-based interfaces, creating smooth animations, and considering accessibility through reduced-motion support.
 
-[GitHub Repository](ADD_YOUR_NEUROMOTION_REPOSITORY_URL)
+**GitHub Repository** (https://github.com/patelmai48/neuramotion)
+**Live Demo** (https://neuramotion.vercel.app)
 
 ---
 
