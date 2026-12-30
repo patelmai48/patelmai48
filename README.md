@@ -206,7 +206,7 @@ An interactive animation playground designed to explore modern frontend animatio
 
 **What I Learned:** Building interactive React components, implementing motion-based interfaces, creating smooth animations, and considering accessibility through reduced-motion support.
 
-[GitHub Repository](https://github.com/patelmai48/neuramotion)
+[GitHub Repository](https://github.com/patelmai48/neuramotion) |
 [Live Demo](https://neuramotion.vercel.app)
 
 ---
@@ -227,7 +227,7 @@ A web-based student registration system designed to digitize student registratio
 
 **What I Learned:** Form handling, CRUD operations, data validation, and database integration.
 
-[Live Demo](https://studentregisterproject.onrender.com)
+[Live Demo](https://studentregisterproject.onrender.com) |
 [GitHub Repository](https://github.com/patelmai48/StudentRegisterProject)
 
 ---
