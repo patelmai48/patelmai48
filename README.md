@@ -164,7 +164,7 @@ A weather forecasting application designed to help users explore weather conditi
 
 **What I Learned:** Working with weather APIs, handling dynamic data, and presenting information through an interactive interface.
 
-**GitHub Repository:** https://github.com/patelmai48/weather-forecast
+[GitHub Repository](https://github.com/patelmai48/weather-forecast)
 
 ---
 
@@ -206,8 +206,8 @@ An interactive animation playground designed to explore modern frontend animatio
 
 **What I Learned:** Building interactive React components, implementing motion-based interfaces, creating smooth animations, and considering accessibility through reduced-motion support.
 
-**GitHub Repository** (https://github.com/patelmai48/neuramotion)
-**Live Demo** (https://neuramotion.vercel.app)
+[GitHub Repository](https://github.com/patelmai48/neuramotion)
+[Live Demo](https://neuramotion.vercel.app)
 
 ---
 
@@ -227,7 +227,8 @@ A web-based student registration system designed to digitize student registratio
 
 **What I Learned:** Form handling, CRUD operations, data validation, and database integration.
 
-[Live Demo](https://studentregisterproject.onrender.com) | [GitHub Repository](https://github.com/patelmai48/StudentRegisterProject)
+[Live Demo](https://studentregisterproject.onrender.com)
+[GitHub Repository](https://github.com/patelmai48/StudentRegisterProject)
 
 ---
 
